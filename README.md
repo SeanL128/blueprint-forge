@@ -6,7 +6,7 @@
 
 ![version](https://img.shields.io/badge/version-1.3.0-blue?style=flat-square) ![Claude Code plugin](https://img.shields.io/badge/Claude_Code-plugin-d97757?style=flat-square) ![license](https://img.shields.io/badge/license-MIT-blue?style=flat-square)
 
-[Learn more →](https://seanlindsay.xyz/blueprint-forge) · [Install](#quick-start) · [Roadmap](#roadmap)
+[Learn more →](https://seanlindsay.dev/blueprint-forge) · [Install](#quick-start) · [Roadmap](#roadmap)
 
 </div>
 
@@ -60,6 +60,6 @@ More in [docs/USAGE.md](docs/USAGE.md).
 
 <div align="center">
 
-Built by Sean Lindsay · [seanlindsay.xyz](https://seanlindsay.xyz)
+Built by Sean Lindsay · [seanlindsay.dev](https://seanlindsay.dev)
 
 </div>
