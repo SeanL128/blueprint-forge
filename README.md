@@ -1,6 +1,9 @@
 <div align="center">
 
-<img src="docs/banner.svg" alt="Blueprint Forge" width="440" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/banner-dark.svg">
+  <img src="docs/banner-light.svg" alt="Blueprint Forge" width="440" />
+</picture>
 
 **A Claude Code plugin that has your most powerful model interview you and write reviewable blueprints while you still have it, so that the cheaper models you'll still have later can build them cold.**
 
